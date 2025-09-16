@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Multiplication Table</title>
+</head>
+<body>
+    <div class="outerbox">
+        <form class="innerbox" onsubmit="call(); return false">
+            <label for="val1">Enter the number for the table:</label>
+            <input type="number" id="val1">
+            <label for="val2">Enter the range (upto):</label>
+            <input type="number" id="val2">
+            <button id="btn" type="submit">Generate Table</button>
+        </form>
+        <br>
+        <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
